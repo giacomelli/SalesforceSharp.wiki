@@ -1,3 +1,6 @@
+### Q. Does SalesforceSharp support operations like Create, Update, Delete and query against an alternative/custom end-point?
+**Yes, it does. Take a look on this explanation: https://github.com/giacomelli/SalesforceSharp/pull/1#issuecomment-29559620**
+
 ### Q. How to fix the "expired access/refresh token" error when I call client.Authenticate(authFlow)?
 **A. If you are passing all need information to IAuthenticationFlow's implementation, maybe you are point to wrong end-point, see below:**
 * Sandbox end-point: https://test.salesforce.com/services/oauth2/token
