@@ -6,3 +6,17 @@
   * This end-point is used for production or in case of Developer Edition Account has the same meaning of Sandbox end-point.
 
 See more in http://wiki.developerforce.com/page/An_Introduction_to_Environments.
+
+***
+
+### Q. Where I can get my client id and client secret?
+**A. Log in your Salesforce account and go to Setup > Build > Create > Apps.** 
+
+Edit or create your app in "Connected Apps" section.
+
+***
+
+### Q. Whre I can get my Security Token?
+**A. Log in your Salesforce account and go to [your name] > My settings > Personal > Reset My Security Token.**
+
+_Remenber: if your IP is not in the whitelist, you'll need to append you API security token to the password when use UsernamePasswordAuthenticationWorkflow._
