@@ -19,7 +19,7 @@ Edit or create your app in "Connected Apps" section.
 
 ***
 
-### Q. Whre I can get my Security Token?
+### Q. Where I can get my Security Token?
 **A. Log in your Salesforce account and go to [your name] > My settings > Personal > Reset My Security Token.**
 
 _Remenber: if your IP is not in the whitelist, you'll need to append you API security token to the password when use UsernamePasswordAuthenticationWorkflow._
