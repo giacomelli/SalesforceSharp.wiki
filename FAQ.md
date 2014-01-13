@@ -12,6 +12,11 @@ See more in http://wiki.developerforce.com/page/An_Introduction_to_Environments.
 
 ***
 
+### Q. The SalesforceClient.Query<T> method is returning the right number of records, but all fields are null. What's wrong?
+**A. Nowadays our DynamicJsonDeserializer only supports bind on public properties.**
+For this reason, all columns in the SELECT's projection should be public properties on the target class, or in other words: PUBLIC FIELDS ARE NOT SUPPORTED.
+***
+
 ### Q. Where I can get my client id and client secret?
 **A. Log in your Salesforce account and go to Setup > Build > Create > Apps.** 
 
