@@ -2,13 +2,15 @@
 The propose of this page is define the rules to development new features or maintenance of existing code of the SalesforceSharp.
 
 # General rules
-Follow the [SOLID](http://en.wikipedia.org/wiki/SOLID_(object-oriented_design) principles to design your code.
+* Follow the [SOLID](http://en.wikipedia.org/wiki/SOLID_(object-oriented_design) principles to design your code.
 
-Keep the classes / methods with only one responsibility and dry. Class with more than 200 lines of code is already a warning sign. Methods with many lines probably indicate that there is more than one operation being performed in its scope.
+* Keep the classes / methods with only one responsibility and dry. Class with more than 200 lines of code is already a warning sign. Methods with many lines probably indicate that there is more than one operation being performed in its scope.
 
-No warnings in code.
+* No warnings in code.
 
-Well documented code and commentaries for complex blocks or not obvious (if it is too complex, review the code using SOLID).
+# Documentation
+* Every public code must be fully documented.
+* Commentaries for complex blocks or not obvious (if it is too complex, review the code using SOLID).
 
 # Naming
 For names of data members (private fields of classes), we use the notation for m_ instance members and s_ for static members.
