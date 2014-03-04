@@ -10,15 +10,15 @@ The purpose of this page is define the rules to develop new features or maintena
 
 # Documentation
 * Public methods, classes and interfaces must be fully documented using [XML documentation comments](http://msdn.microsoft.com/en-us/library/5ast78ax.aspx).
+* Do not use "#pragma warning disable" to disable the warnings about public members documentation missing.
 * Commentaries for complex blocks or not obvious (if it is too complex, review the code using SOLID).
 
 # Naming
-For names of data members (private fields of classes), we use the notation for m_ instance members and s_ for static members.
-### Example
-m_context;
+* For names of data members (private fields of classes), we use the notation for m_ instance members and s_ for static members.
+Example: m_context and s_instancesCount.
 
-s_instancesCount.
-
+* The right way to write is "Salesforce", not "SalesForce".
+ 
 For the rest we use the standard set by [Microsoft: Naming Guidelines](http://msdn.microsoft.com/en-us/library/ms229002.aspx).
 
 
