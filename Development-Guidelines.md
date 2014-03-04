@@ -1,5 +1,5 @@
 # Introduction
-The propose of this page is define the rules to development new features or maintenance of existing code of the SalesforceSharp.
+The purpose of this page is define the rules to develop new features or maintenance of existing code in SalesforceSharp.
 
 # General rules
 * Follow the [SOLID](http://en.wikipedia.org/wiki/SOLID_(object-oriented_design)) principles to design your code.
@@ -23,15 +23,15 @@ For the rest we use the standard set by [Microsoft: Naming Guidelines](http://ms
 
 
 # Testing
-We should create Unit Tests and Functional Tests for every new feature. In some cases the Unit Tests are not possible because the SalesforceSharp depends directly from RestClient (RestSharp) [this is good point for refactoring, we could remove this directly dependency]. So, in some cases Unit Tests are not possible, but the functional tests are! 
+We should create Unit Tests and Functional Tests for every new feature. In some cases the Unit Tests are not possible because SalesforceSharp depends directly upon RestClient (RestSharp) [this is good point for refactoring, we could remove this direct dependency]. So, in some cases Unit Tests are not possible, but functional tests are! 
 
 The name of test files should be the name of target class concatenated with the suffix "Test".
 * Target class: SalesforceClient
 * Test class: SalesforceClientTest
 
 The name of the test methods should be follow the below structure:
-<Name of the method been tested>_<Inputs>_<Output or expected behavior>
-Exemplo: 
+<Name of the method being tested>_<Inputs>_<Output or expected behavior>
+Example: 
 * Create_ValidRecordWithAnonymous_Created
 * Create_ValidRecordWithClassWithWrongProperties_Exception
 * Update_InvalidId_Exception
