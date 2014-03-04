@@ -9,7 +9,7 @@ The propose of this page is define the rules to development new features or main
 * No warnings in code.
 
 # Documentation
-* Every public code must be fully documented.
+* Public methods, classes and interfaces must be fully documented using [XML documentation comments](http://msdn.microsoft.com/en-us/library/5ast78ax.aspx).
 * Commentaries for complex blocks or not obvious (if it is too complex, review the code using SOLID).
 
 # Naming
