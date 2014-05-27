@@ -20,7 +20,7 @@ For this reason, all columns in the SELECT's projection should be public propert
 ### Q. Where I can get my client id and client secret?
 **A. Log in your Salesforce account and go to Setup > Build > Create > Apps.** 
 
-Edit or create your app in "Connected Apps" section.
+Edit (click in the name of the app) or create your app in "Connected Apps" section. Your client id (consumer key) and client secret (consumer secret) will be on "API (Enable OAuth Settings)" section.
 
 ***
 
