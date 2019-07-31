@@ -17,6 +17,8 @@ See more at http://wiki.developerforce.com/page/An_Introduction_to_Environments.
 For this reason, all columns in the SELECT's projection should be public properties on the target class, or in other words: PUBLIC FIELDS ARE NOT SUPPORTED.
 ***
 
+> Note: custom objects are return from Salesforce with the `__c` suffix, for this reason you need to add the same suffix to your class properties.
+
 ### Q. Where I can get my client id and client secret?
 **A. Log in your Salesforce account and go to Setup > Build > Create > Apps.** 
 
